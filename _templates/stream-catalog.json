@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-20",
+  "adhans": [
+    {
+      "id": "adhan_example_1",
+      "titleAr": "أذان مثال",
+      "reciterAr": "اسم المؤذن",
+      "url": "https://your-host.example/audio/adhan-example.mp3",
+      "durationSec": 210
+    }
+  ],
+  "duas": [
+    {
+      "id": "dua_kumayl",
+      "titleAr": "دعاء كميل",
+      "reciterAr": "اسم القارئ",
+      "category": "SCHEDULED_WEEKLY",
+      "scheduleKey": "THURSDAY_NIGHT",
+      "url": "https://your-host.example/audio/dua-kumayl.mp3",
+      "durationSec": 1140,
+      "textAssetId": "dua_kumayl",
+      "textInlineAr": null
+    },
+    {
+      "id": "dua_tawassul",
+      "titleAr": "دعاء التوسل",
+      "reciterAr": "اسم القارئ",
+      "category": "SCHEDULED_WEEKLY",
+      "scheduleKey": "TUESDAY_NIGHT",
+      "url": "https://your-host.example/audio/dua-tawassul.mp3",
+      "durationSec": 900,
+      "textAssetId": "dua_tawassul",
+      "textInlineAr": null
+    },
+    {
+      "id": "dua_nudbah",
+      "titleAr": "دعاء الندبة",
+      "reciterAr": "اسم القارئ",
+      "category": "SCHEDULED_WEEKLY",
+      "scheduleKey": "FRIDAY_MORNING",
+      "url": "https://your-host.example/audio/dua-nudbah.mp3",
+      "durationSec": 1500,
+      "textAssetId": "dua_nudbah",
+      "textInlineAr": null
+    },
+    {
+      "id": "dua_simat",
+      "titleAr": "دعاء السمات",
+      "reciterAr": "اسم القارئ",
+      "category": "SCHEDULED_WEEKLY",
+      "scheduleKey": "FRIDAY_AFTERNOON",
+      "url": "https://your-host.example/audio/dua-simat.mp3",
+      "durationSec": 780,
+      "textAssetId": "dua_simat",
+      "textInlineAr": null
+    },
+    {
+      "id": "dua_iftitah",
+      "titleAr": "دعاء الافتتاح",
+      "reciterAr": "اسم القارئ",
+      "category": "SCHEDULED_OCCASION",
+      "scheduleKey": "RAMADAN_NIGHT",
+      "url": "https://your-host.example/audio/dua-iftitah.mp3",
+      "durationSec": 960,
+      "textAssetId": "dua_iftitah",
+      "textInlineAr": null
+    },
+    {
+      "id": "hadith_al_kisa",
+      "titleAr": "حديث الكساء",
+      "reciterAr": "اسم القارئ",
+      "category": "ROTATION_POOL",
+      "scheduleKey": null,
+      "url": "https://your-host.example/audio/hadith-al-kisa.mp3",
+      "durationSec": 720,
+      "textAssetId": "hadith_al_kisa",
+      "textInlineAr": null
+    }
+  ]
+}
